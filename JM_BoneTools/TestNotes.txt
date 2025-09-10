@@ -1,0 +1,9 @@
+JM Bone Highlight Tool - Test Notes
+1) Installation: unzip into Scripts/tool/JM_BoneTools/
+2) Restart Moho, open tools: Bone Highlight and Bone Library should appear.
+3) Highlighting: use tool on a bone layer, drag, click, shift to add.
+4) Strength: set and apply.
+5) Clone/Mirror/Offset: test with clones count and offset modes.
+6) Save group: select bones, enter folder (or Default), group name, Save.
+7) Load group: use Bone Library or Apply Group in highlight tool.
+8) Metadata: edit folder and group notes and verify timestamps.
